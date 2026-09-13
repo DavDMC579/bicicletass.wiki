@@ -1,5 +1,5 @@
 ## Requerimientos
-|-Código-| Descripción | Usuario funcional |
+| Código | Descripción | Usuario funcional |
 | ------ | ----------- | ----------------- |
 | RQ01   | El programa permite adicionar una bicicleta en uno de los espacios vacios disponibles (20 cupos) en el parqueadero identificandola con el numero de identificacion del propietario, el serial y color de la bicicleta | @vinni |
 | RQ02   | Registrar la salida de la bicicleta con la identificación del propietario y cobrar $10 por minuto | @vinni |
