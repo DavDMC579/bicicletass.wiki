@@ -2,4 +2,4 @@
 
 [Requerimientos](Requerimientos)
 
-[Diseño conceptual](Diseño conceptual)
+[Diseño conceptual](Diseñoconceptual)
